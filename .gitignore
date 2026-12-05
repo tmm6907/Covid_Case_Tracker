@@ -1,3 +1,16 @@
 django/src/covid_case_tracker/covid_case_tracker/settings.py
 django/src/covid_case_tracker/covid_case_tracker/__pycache__/settings.cpython-37.pyc
 lib/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv artifacts (root-level venv)
+/pyvenv.cfg
+/bin/
+/lib64/
+/share/
+
+# Editor
+.vscode/
